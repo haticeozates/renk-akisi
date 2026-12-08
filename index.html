@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1630" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta
+      name="description"
+      content="Renk Akışı, günlük ödüller, ipuçları ve ek tüp yardımlarıyla renkli sıvıları sıraladığın mobil bulmaca oyunudur."
+    />
+    <title>Renk Akışı - Su Sıralama Bulmacası</title>
+    <style>
+      /* Faz 7: CSS ve JS gelmeden önceki ilk kare beyaz değil, oyunun zemini olsun. */
+      html { background: #0b1630; color-scheme: dark; }
+      .boot-splash { position: fixed; inset: 0; display: grid; place-items: center; }
+      .boot-splash img { width: 96px; height: 96px; border-radius: 22px; }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div class="boot-splash" aria-hidden="true"><img src="./icons/icon-192.png" alt="" width="96" height="96" /></div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

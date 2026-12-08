@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Renk Akışı</string>
+    <string name="title_activity_main">Renk Akışı</string>
+    <string name="package_name">com.renkakisi.game</string>
+    <string name="custom_url_scheme">com.renkakisi.game</string>
+</resources>
